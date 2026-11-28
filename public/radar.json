@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T20:58:37.096Z",
+  "generatedAt": "2026-11-28T19:50:03.017Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-11-27",
-  "collectedAtBrt": "27/11/2026 17:58 BRT",
-  "previousCollectedDateBrt": "2026-11-26",
+  "collectedDateBrt": "2026-11-28",
+  "collectedAtBrt": "28/11/2026 16:50 BRT",
+  "previousCollectedDateBrt": "2026-11-27",
   "radar": [
     {
       "id": "openrouter",
@@ -185,7 +185,7 @@
       "dateLabel": "27/11/2026",
       "url": "https://huggingface.co/blog/video-trainium3",
       "fingerprint": "https://huggingface.co/blog/video-trainium3",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Proxy de código aberto que unifica a API de vários provedores.",
-      "topic": "1.108.18 (LTS)",
-      "date": "2026-11-26T21:36:20.000Z",
-      "dateLabel": "26/11/2026",
-      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.18",
-      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.108.18",
+      "topic": "v1.113.0-dev.2",
+      "date": "2026-11-28T18:33:03.000Z",
+      "dateLabel": "28/11/2026",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0-dev.2",
+      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0-dev.2",
       "isNew": true,
       "carried": false
     },
@@ -241,7 +241,7 @@
       "dateLabel": "27/11/2026",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
       "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -269,7 +269,7 @@
       "dateLabel": "27/11/2026",
       "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.40",
       "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.40",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
