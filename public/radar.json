@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:17:19.550Z",
+  "generatedAt": "2026-12-01T01:39:06.814Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-11-29",
-  "collectedAtBrt": "29/11/2026 17:17 BRT",
-  "previousCollectedDateBrt": "2026-11-28",
+  "collectedDateBrt": "2026-11-30",
+  "collectedAtBrt": "30/11/2026 22:39 BRT",
+  "previousCollectedDateBrt": "2026-11-29",
   "radar": [
     {
       "id": "openrouter",
@@ -68,7 +68,7 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Inferência de baixa latência em hardware próprio.",
-      "topic": "Groq Among the First to",
+      "topic": "Groq among the first to",
       "date": "2026-08-24",
       "dateLabel": "24/08/2026",
       "url": "https://groq.com/blog/groq-among-the-first-to-bring-nvidia-groq-3-lpx-and-vera-rubin-nvl72-to-market",
@@ -152,12 +152,12 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Catálogo de modelos da AWS servido pela API do Amazon Bedrock.",
-      "topic": "Introducing the Amazon Bedrock Trusted",
-      "date": "2026-11-24T05:01:14.000Z",
-      "dateLabel": "24/11/2026",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-      "isNew": false,
+      "topic": "Navigating EU AI Act requirements",
+      "date": "2026-11-30T18:55:54.000Z",
+      "dateLabel": "30/11/2026",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "isNew": true,
       "carried": false
     },
     {
@@ -180,12 +180,12 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Inferência e roteamento de modelos publicados no Hugging Face.",
-      "topic": "Taking Trainium3 to the Track:",
-      "date": "2026-11-27",
-      "dateLabel": "27/11/2026",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "fingerprint": "https://huggingface.co/blog/video-trainium3",
-      "isNew": false,
+      "topic": "State of Open Source on",
+      "date": "2026-11-30T22:15:02.000Z",
+      "dateLabel": "30/11/2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "fingerprint": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "isNew": true,
       "carried": false
     },
     {
@@ -199,7 +199,7 @@
       "dateLabel": "28/11/2026",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.0-rc.2",
       "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.112.0-rc.2",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -236,12 +236,12 @@
       "region": null,
       "group": "harness",
       "blurb": "Agente de código da OpenAI, no app e na linha de comando.",
-      "topic": "0.174.0-alpha.9",
-      "date": "2026-11-27T17:01:23.000Z",
-      "dateLabel": "27/11/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
-      "isNew": false,
+      "topic": "0.174.0-alpha.11",
+      "date": "2026-12-01T01:27:01.000Z",
+      "dateLabel": "30/11/2026",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
+      "isNew": true,
       "carried": false
     },
     {
@@ -255,7 +255,7 @@
       "dateLabel": "29/11/2026",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
       "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -292,12 +292,12 @@
       "region": null,
       "group": "harness",
       "blurb": "Agente de código da Anthropic no terminal.",
-      "topic": "v2.1.332",
-      "date": "2026-11-25T01:32:14.000Z",
-      "dateLabel": "24/11/2026",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-      "fingerprint": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-      "isNew": false,
+      "topic": "v2.1.333",
+      "date": "2026-11-30T22:30:49.000Z",
+      "dateLabel": "30/11/2026",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "fingerprint": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "isNew": true,
       "carried": false
     }
   ]
