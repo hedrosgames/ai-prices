@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:37:21.897Z",
+  "generatedAt": "2026-12-05T20:14:22.532Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-04",
-  "collectedAtBrt": "04/12/2026 17:37 BRT",
+  "collectedDateBrt": "2026-12-05",
+  "collectedAtBrt": "05/12/2026 17:14 BRT",
   "unit": "USD por 1 milhão de tokens",
-  "previousCollectedDateBrt": "2026-12-03",
+  "previousCollectedDateBrt": "2026-12-04",
   "models": [
     {
       "id": "gpt-6-astra-short",
@@ -206,7 +206,7 @@
       "inputPerMillion": 2,
       "outputPerMillion": 6,
       "priceStatus": "official",
-      "priceAsOf": "2026-12-04",
+      "priceAsOf": "2026-12-05",
       "aaLabel": null,
       "aaStatus": null,
       "deltaInput": 0,
@@ -214,7 +214,7 @@
       "sourceId": "xai",
       "sourceLabel": "xAI",
       "sourceUrl": "https://docs.x.ai/developers/pricing",
-      "collectedLabel": "04/12/2026 17:37 BRT"
+      "collectedLabel": "05/12/2026 17:14 BRT"
     },
     {
       "id": "grok-4-6",
@@ -225,7 +225,7 @@
       "inputPerMillion": 2,
       "outputPerMillion": 6,
       "priceStatus": "official",
-      "priceAsOf": "2026-12-04",
+      "priceAsOf": "2026-12-05",
       "aaLabel": null,
       "aaStatus": null,
       "deltaInput": 0,
@@ -233,7 +233,7 @@
       "sourceId": "xai",
       "sourceLabel": "xAI",
       "sourceUrl": "https://docs.x.ai/developers/pricing",
-      "collectedLabel": "04/12/2026 17:37 BRT"
+      "collectedLabel": "05/12/2026 17:14 BRT"
     },
     {
       "id": "grok-4-5",
@@ -244,7 +244,7 @@
       "inputPerMillion": 2,
       "outputPerMillion": 6,
       "priceStatus": "official",
-      "priceAsOf": "2026-12-04",
+      "priceAsOf": "2026-12-05",
       "aaLabel": null,
       "aaStatus": null,
       "deltaInput": 0,
@@ -252,7 +252,7 @@
       "sourceId": "xai",
       "sourceLabel": "xAI",
       "sourceUrl": "https://docs.x.ai/developers/pricing",
-      "collectedLabel": "04/12/2026 17:37 BRT"
+      "collectedLabel": "05/12/2026 17:14 BRT"
     },
     {
       "id": "grok-4-3",
@@ -263,7 +263,7 @@
       "inputPerMillion": 1.25,
       "outputPerMillion": 2.5,
       "priceStatus": "official",
-      "priceAsOf": "2026-12-04",
+      "priceAsOf": "2026-12-05",
       "aaLabel": null,
       "aaStatus": null,
       "deltaInput": 0,
@@ -271,7 +271,7 @@
       "sourceId": "xai",
       "sourceLabel": "xAI",
       "sourceUrl": "https://docs.x.ai/developers/pricing",
-      "collectedLabel": "04/12/2026 17:37 BRT"
+      "collectedLabel": "05/12/2026 17:14 BRT"
     },
     {
       "id": "qwen3-8-max",

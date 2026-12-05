@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:37:21.897Z",
+  "generatedAt": "2026-12-05T20:14:22.532Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-04",
-  "collectedAtBrt": "04/12/2026 17:37 BRT",
-  "previousCollectedDateBrt": "2026-12-03",
+  "collectedDateBrt": "2026-12-05",
+  "collectedAtBrt": "05/12/2026 17:14 BRT",
+  "previousCollectedDateBrt": "2026-12-04",
   "releases": [
     {
       "id": "openai",
@@ -12,11 +12,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "Expanding AI access for California’s",
-      "date": "2026-12-04T16:00:00.000Z",
-      "dateLabel": "04/12/2026",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "fingerprint": "https://openai.com/index/expanding-ai-access-california-government",
+      "topic": "Joint statement from OpenAI and",
+      "date": "2026-12-05T09:00:00.000Z",
+      "dateLabel": "05/12/2026",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "fingerprint": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "isNew": true,
       "carried": false
     },
@@ -87,7 +87,7 @@
       "dateLabel": "04/12/2026",
       "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
       "fingerprint": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -171,7 +171,7 @@
       "dateLabel": "03/12/2026",
       "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.43",
       "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.43",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -180,12 +180,12 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "v2.4.4",
-      "date": "2026-12-03T00:37:51.000Z",
-      "dateLabel": "02/12/2026",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
-      "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
-      "isNew": false,
+      "topic": "v2.4.5",
+      "date": "2026-12-05T00:05:19.000Z",
+      "dateLabel": "04/12/2026",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+      "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+      "isNew": true,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "rust-v0.176.0-alpha.11",
-      "date": "2026-12-04T20:15:20.000Z",
-      "dateLabel": "04/12/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.11",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.11",
+      "topic": "rust-v0.176.0-alpha.21",
+      "date": "2026-12-05T19:43:55.000Z",
+      "dateLabel": "05/12/2026",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
       "isNew": true,
       "carried": false
     },
