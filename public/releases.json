@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T20:14:22.532Z",
+  "generatedAt": "2026-12-06T20:14:45.168Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-05",
-  "collectedAtBrt": "05/12/2026 17:14 BRT",
-  "previousCollectedDateBrt": "2026-12-04",
+  "collectedDateBrt": "2026-12-06",
+  "collectedAtBrt": "06/12/2026 17:14 BRT",
+  "previousCollectedDateBrt": "2026-12-05",
   "releases": [
     {
       "id": "openai",
@@ -17,7 +17,7 @@
       "dateLabel": "05/12/2026",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "fingerprint": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -27,8 +27,8 @@
       "group": null,
       "blurb": null,
       "topic": "Introducing Claude Fable 5.2 and",
-      "date": "2026-10-18",
-      "dateLabel": "18/10/2026",
+      "date": "2026-12-04",
+      "dateLabel": "04/12/2026",
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "fingerprint": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "isNew": false,
@@ -166,12 +166,12 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "v7.8.43 (pre-release)",
-      "date": "2026-12-03T19:58:45.000Z",
-      "dateLabel": "03/12/2026",
-      "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.43",
-      "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.43",
-      "isNew": false,
+      "topic": "v7.8.44 (pre-release)",
+      "date": "2026-12-06T20:14:11.000Z",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.44",
+      "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.44",
+      "isNew": true,
       "carried": false
     },
     {
@@ -185,7 +185,7 @@
       "dateLabel": "04/12/2026",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
       "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "rust-v0.176.0-alpha.21",
-      "date": "2026-12-05T19:43:55.000Z",
-      "dateLabel": "05/12/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+      "topic": "0.176.0-alpha.26",
+      "date": "2026-12-06T18:35:08.000Z",
+      "dateLabel": "06/12/2026",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
       "isNew": true,
       "carried": false
     },
