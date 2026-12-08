@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:14:45.168Z",
+  "generatedAt": "2026-12-08T01:43:57.800Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-06",
-  "collectedAtBrt": "06/12/2026 17:14 BRT",
-  "previousCollectedDateBrt": "2026-12-05",
+  "collectedDateBrt": "2026-12-07",
+  "collectedAtBrt": "07/12/2026 22:43 BRT",
+  "previousCollectedDateBrt": "2026-12-06",
   "releases": [
     {
       "id": "openai",
@@ -82,12 +82,12 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "Monitor AWS Quick and Kiro",
-      "date": "2026-12-04T15:47:36.000Z",
-      "dateLabel": "04/12/2026",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-      "isNew": false,
+      "topic": "Introducing training, model deployment, and",
+      "date": "2026-12-07T21:20:42.000Z",
+      "dateLabel": "07/12/2026",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "isNew": true,
       "carried": false
     },
     {
@@ -110,12 +110,12 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "Embed 5 and Rerank 5",
+      "topic": "Announcing Cohere Transcribe 2 and",
       "date": null,
       "dateLabel": null,
-      "url": "https://docs.cohere.com/v2/changelog/embed-rerank-v5-openrouter",
-      "fingerprint": "https://docs.cohere.com/v2/changelog/embed-rerank-v5-openrouter",
-      "isNew": false,
+      "url": "https://docs.cohere.com/v2/changelog/transcribe-2",
+      "fingerprint": "https://docs.cohere.com/v2/changelog/transcribe-2",
+      "isNew": true,
       "carried": false
     },
     {
@@ -171,7 +171,7 @@
       "dateLabel": "06/12/2026",
       "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.44",
       "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.44",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "0.176.0-alpha.26",
-      "date": "2026-12-06T18:35:08.000Z",
-      "dateLabel": "06/12/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+      "topic": "0.176.0-alpha.38",
+      "date": "2026-12-08T01:17:11.000Z",
+      "dateLabel": "07/12/2026",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
       "isNew": true,
       "carried": false
     },
