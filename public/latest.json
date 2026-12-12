@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T05:40:20.238Z",
+  "generatedAt": "2026-12-12T05:39:51.798Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-11",
-  "collectedAtBrt": "11/12/2026 02:40 BRT",
+  "collectedDateBrt": "2026-12-12",
+  "collectedAtBrt": "12/12/2026 02:39 BRT",
   "unit": "USD por 1 milhão de tokens",
-  "previousCollectedDateBrt": "2026-12-09",
+  "previousCollectedDateBrt": "2026-12-11",
   "models": [
     {
       "id": "gpt-6-astra-short",
       "family": "GPT",
       "name": "GPT-6 Astra",
       "variant": "contexto curto",
-      "note": "contexto curto. Pesquisa Modelos 2026-09-22. Standard descrito lá como ≤272K.. Fetch não usado: gpt-6-astra ausente na tabela Standard",
+      "note": "contexto curto. Pesquisa Modelos 2026-09-22. Standard descrito lá como ≤272K.. Fetch não usado: tabela Standard não encontrada",
       "inputPerMillion": 10,
       "outputPerMillion": 50,
       "priceStatus": "seed",
@@ -31,7 +31,7 @@
       "family": "GPT",
       "name": "GPT-6 Astra",
       "variant": "contexto longo",
-      "note": "contexto longo. Pesquisa Modelos 2026-09-22. Long context descrito lá como >272K.. Fetch não usado: gpt-6-astra ausente na tabela Standard",
+      "note": "contexto longo. Pesquisa Modelos 2026-09-22. Long context descrito lá como >272K.. Fetch não usado: tabela Standard não encontrada",
       "inputPerMillion": 20,
       "outputPerMillion": 75,
       "priceStatus": "seed",
@@ -206,7 +206,7 @@
       "inputPerMillion": 2,
       "outputPerMillion": 6,
       "priceStatus": "official",
-      "priceAsOf": "2026-12-11",
+      "priceAsOf": "2026-12-12",
       "aaLabel": null,
       "aaStatus": null,
       "deltaInput": 0,
@@ -214,7 +214,7 @@
       "sourceId": "xai",
       "sourceLabel": "xAI",
       "sourceUrl": "https://docs.x.ai/developers/pricing",
-      "collectedLabel": "11/12/2026 02:40 BRT"
+      "collectedLabel": "12/12/2026 02:39 BRT"
     },
     {
       "id": "grok-4-6",
@@ -225,7 +225,7 @@
       "inputPerMillion": 2,
       "outputPerMillion": 6,
       "priceStatus": "official",
-      "priceAsOf": "2026-12-11",
+      "priceAsOf": "2026-12-12",
       "aaLabel": null,
       "aaStatus": null,
       "deltaInput": 0,
@@ -233,7 +233,7 @@
       "sourceId": "xai",
       "sourceLabel": "xAI",
       "sourceUrl": "https://docs.x.ai/developers/pricing",
-      "collectedLabel": "11/12/2026 02:40 BRT"
+      "collectedLabel": "12/12/2026 02:39 BRT"
     },
     {
       "id": "grok-4-5",
@@ -244,7 +244,7 @@
       "inputPerMillion": 2,
       "outputPerMillion": 6,
       "priceStatus": "official",
-      "priceAsOf": "2026-12-11",
+      "priceAsOf": "2026-12-12",
       "aaLabel": null,
       "aaStatus": null,
       "deltaInput": 0,
@@ -252,7 +252,7 @@
       "sourceId": "xai",
       "sourceLabel": "xAI",
       "sourceUrl": "https://docs.x.ai/developers/pricing",
-      "collectedLabel": "11/12/2026 02:40 BRT"
+      "collectedLabel": "12/12/2026 02:39 BRT"
     },
     {
       "id": "grok-4-3",
@@ -263,7 +263,7 @@
       "inputPerMillion": 1.25,
       "outputPerMillion": 2.5,
       "priceStatus": "official",
-      "priceAsOf": "2026-12-11",
+      "priceAsOf": "2026-12-12",
       "aaLabel": null,
       "aaStatus": null,
       "deltaInput": 0,
@@ -271,7 +271,7 @@
       "sourceId": "xai",
       "sourceLabel": "xAI",
       "sourceUrl": "https://docs.x.ai/developers/pricing",
-      "collectedLabel": "11/12/2026 02:40 BRT"
+      "collectedLabel": "12/12/2026 02:39 BRT"
     },
     {
       "id": "qwen3-8-max",
@@ -299,7 +299,7 @@
       "label": "OpenAI",
       "url": "https://developers.openai.com/api/docs/pricing",
       "status": "error",
-      "detail": "gpt-6-astra ausente na tabela Standard"
+      "detail": "tabela Standard não encontrada"
     },
     {
       "id": "anthropic",
