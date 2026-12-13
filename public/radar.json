@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T05:39:51.798Z",
+  "generatedAt": "2026-12-13T04:12:12.876Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-12",
-  "collectedAtBrt": "12/12/2026 02:39 BRT",
-  "previousCollectedDateBrt": "2026-12-11",
+  "collectedDateBrt": "2026-12-13",
+  "collectedAtBrt": "13/12/2026 01:12 BRT",
+  "previousCollectedDateBrt": "2026-12-12",
   "radar": [
     {
       "id": "openrouter",
@@ -17,7 +17,7 @@
       "dateLabel": "10/12/2026",
       "url": "https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/",
       "fingerprint": "https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -115,7 +115,7 @@
       "dateLabel": "10/12/2026",
       "url": "https://blogs.novita.ai/qwen4-35b-a3b-on-novita-ai/",
       "fingerprint": "https://blogs.novita.ai/qwen4-35b-a3b-on-novita-ai/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -157,7 +157,7 @@
       "dateLabel": "11/12/2026",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
       "fingerprint": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -185,7 +185,7 @@
       "dateLabel": "11/12/2026",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
       "fingerprint": "https://huggingface.co/blog/training-swarms-part-2",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Proxy de código aberto que unifica a API de vários provedores.",
-      "topic": "v1.113.3",
-      "date": "2026-12-12T05:06:42.000Z",
-      "dateLabel": "12/12/2026",
-      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.3",
-      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.113.3",
+      "topic": "v1.112.6",
+      "date": "2026-12-13T03:37:07.000Z",
+      "dateLabel": "13/12/2026",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.6",
+      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.112.6",
       "isNew": true,
       "carried": false
     },
@@ -236,11 +236,11 @@
       "region": null,
       "group": "harness",
       "blurb": "Agente de código da OpenAI, no app e na linha de comando.",
-      "topic": "0.177.3",
-      "date": "2026-12-11T23:28:18.000Z",
-      "dateLabel": "11/12/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "topic": "0.177.4",
+      "date": "2026-12-12T22:01:05.000Z",
+      "dateLabel": "12/12/2026",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
       "isNew": true,
       "carried": false
     },
@@ -255,7 +255,7 @@
       "dateLabel": "11/12/2026",
       "url": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
       "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -297,7 +297,7 @@
       "dateLabel": "11/12/2026",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "fingerprint": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     }
   ]
