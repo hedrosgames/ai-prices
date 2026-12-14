@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T04:12:12.876Z",
+  "generatedAt": "2026-12-14T03:37:19.718Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-13",
-  "collectedAtBrt": "13/12/2026 01:12 BRT",
-  "previousCollectedDateBrt": "2026-12-12",
+  "collectedDateBrt": "2026-12-14",
+  "collectedAtBrt": "14/12/2026 00:37 BRT",
+  "previousCollectedDateBrt": "2026-12-13",
   "radar": [
     {
       "id": "openrouter",
@@ -26,12 +26,12 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Roteador com fallback entre provedores compatíveis com a API da OpenAI.",
-      "topic": "v0.6.1 (2026-12-11)",
-      "date": "2026-12-11T03:08:09.000Z",
-      "dateLabel": "11/12/2026",
-      "url": "https://github.com/decolua/9router/releases/tag/v0.6.1",
-      "fingerprint": "https://github.com/decolua/9router/releases/tag/v0.6.1",
-      "isNew": false,
+      "topic": "v0.6.2 (2026-12-13)",
+      "date": "2026-12-13T10:44:33.000Z",
+      "dateLabel": "13/12/2026",
+      "url": "https://github.com/decolua/9router/releases/tag/v0.6.2",
+      "fingerprint": "https://github.com/decolua/9router/releases/tag/v0.6.2",
+      "isNew": true,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Proxy de código aberto que unifica a API de vários provedores.",
-      "topic": "v1.112.6",
-      "date": "2026-12-13T03:37:07.000Z",
+      "topic": "v1.113.4",
+      "date": "2026-12-13T04:22:59.000Z",
       "dateLabel": "13/12/2026",
-      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.6",
-      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.112.6",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.4",
+      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.113.4",
       "isNew": true,
       "carried": false
     },
@@ -241,7 +241,7 @@
       "dateLabel": "12/12/2026",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
       "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
