@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T20:56:28.752Z",
+  "generatedAt": "2026-12-17T17:50:32.199Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-16",
-  "collectedAtBrt": "16/12/2026 17:56 BRT",
-  "previousCollectedDateBrt": "2026-12-15",
+  "collectedDateBrt": "2026-12-17",
+  "collectedAtBrt": "17/12/2026 14:50 BRT",
+  "previousCollectedDateBrt": "2026-12-16",
   "releases": [
     {
       "id": "openai",
@@ -12,11 +12,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "How Deutsche Telekom turns conversation",
-      "date": "2026-12-16",
-      "dateLabel": "16/12/2026",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "fingerprint": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "topic": "Global post-election report",
+      "date": "2026-12-17T17:00:00.000Z",
+      "dateLabel": "17/12/2026",
+      "url": "https://openai.com/index/global-post-election-report",
+      "fingerprint": "https://openai.com/index/global-post-election-report",
       "isNew": true,
       "carried": false
     },
@@ -32,7 +32,7 @@
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "fingerprint": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "isNew": false,
-      "carried": false
+      "carried": true
     },
     {
       "id": "google",
@@ -45,7 +45,7 @@
       "dateLabel": "16/12/2026",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "fingerprint": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -82,11 +82,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "Build agentic customer research workflows",
-      "date": "2026-12-16T20:36:31.000Z",
-      "dateLabel": "16/12/2026",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "topic": "Where to split large models",
+      "date": "2026-12-17T16:07:20.000Z",
+      "dateLabel": "17/12/2026",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
       "isNew": true,
       "carried": false
     },
@@ -115,7 +115,7 @@
       "dateLabel": null,
       "url": "https://docs.cohere.com/v2/changelog/parse-v5-1",
       "fingerprint": "https://docs.cohere.com/v2/changelog/parse-v5-1",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -166,11 +166,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "JetBrains 7.2.1-rc.15",
-      "date": "2026-12-16T20:14:31.000Z",
-      "dateLabel": "16/12/2026",
-      "url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.15",
-      "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.15",
+      "topic": "jetbrains/v7.2.1-rc.17: Merge pull request #1725",
+      "date": "2026-12-17T17:20:09.000Z",
+      "dateLabel": "17/12/2026",
+      "url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.17",
+      "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.17",
       "isNew": true,
       "carried": false
     },
@@ -180,12 +180,12 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "process-daemon v0.6.1",
-      "date": "2026-12-11T22:48:24.000Z",
-      "dateLabel": "11/12/2026",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
-      "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
-      "isNew": false,
+      "topic": "v2.6.2",
+      "date": "2026-12-17T17:42:06.000Z",
+      "dateLabel": "17/12/2026",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.2",
+      "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.6.2",
+      "isNew": true,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "0.180.0-alpha.2",
-      "date": "2026-12-16T05:00:33.000Z",
+      "topic": "0.179.0-alpha.5.1",
+      "date": "2026-12-17T02:10:05.000Z",
       "dateLabel": "16/12/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
       "isNew": true,
       "carried": false
     },
