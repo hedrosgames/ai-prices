@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T17:35:45.734Z",
+  "generatedAt": "2026-12-19T16:50:52.357Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-18",
-  "collectedAtBrt": "18/12/2026 14:35 BRT",
-  "previousCollectedDateBrt": "2026-12-17",
+  "collectedDateBrt": "2026-12-19",
+  "collectedAtBrt": "19/12/2026 13:50 BRT",
+  "previousCollectedDateBrt": "2026-12-18",
   "radar": [
     {
       "id": "openrouter",
@@ -40,12 +40,12 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Nuvem de inferência para modelos abertos, inclusive endpoints dedicados.",
-      "topic": "Multi-teacher on-policy distillation (MOPD)",
-      "date": "2026-12-16",
-      "dateLabel": "16/12/2026",
-      "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
-      "fingerprint": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
-      "isNew": false,
+      "topic": "Multi-cluster is where you start,",
+      "date": "2026-12-18",
+      "dateLabel": "18/12/2026",
+      "url": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+      "fingerprint": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+      "isNew": true,
       "carried": false
     },
     {
@@ -152,11 +152,11 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Catálogo de modelos da AWS servido pela API do Amazon Bedrock.",
-      "topic": "Build and refine dashboards through",
-      "date": "2026-12-17T21:02:54.000Z",
-      "dateLabel": "17/12/2026",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
-      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "topic": "Introducing GLM 5.4 on Amazon",
+      "date": "2026-12-18T19:10:24.000Z",
+      "dateLabel": "18/12/2026",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
       "isNew": true,
       "carried": false
     },
@@ -185,7 +185,7 @@
       "dateLabel": "18/12/2026",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "fingerprint": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Proxy de código aberto que unifica a API de vários provedores.",
-      "topic": "v1.116.0-dev.1",
-      "date": "2026-12-18T09:13:18.000Z",
+      "topic": "v1.114.2",
+      "date": "2026-12-19T02:39:20.000Z",
       "dateLabel": "18/12/2026",
-      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0-dev.1",
-      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0-dev.1",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.2",
+      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.114.2",
       "isNew": true,
       "carried": false
     },
@@ -236,11 +236,11 @@
       "region": null,
       "group": "harness",
       "blurb": "Agente de código da OpenAI, no app e na linha de comando.",
-      "topic": "0.180.0-alpha.7",
-      "date": "2026-12-18T17:35:46.000Z",
-      "dateLabel": "18/12/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+      "topic": "rust-v0.180.0-alpha.10",
+      "date": "2026-12-19T06:57:06.000Z",
+      "dateLabel": "19/12/2026",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
       "isNew": true,
       "carried": false
     },
@@ -255,7 +255,7 @@
       "dateLabel": "18/12/2026",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
       "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -269,7 +269,7 @@
       "dateLabel": "18/12/2026",
       "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.10.0",
       "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.10.0",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -292,11 +292,11 @@
       "region": null,
       "group": "harness",
       "blurb": "Agente de código da Anthropic no terminal.",
-      "topic": "v2.1.352",
-      "date": "2026-12-17T18:35:15.000Z",
-      "dateLabel": "17/12/2026",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "fingerprint": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "topic": "v2.1.353",
+      "date": "2026-12-18T20:34:55.000Z",
+      "dateLabel": "18/12/2026",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "fingerprint": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "isNew": true,
       "carried": false
     }
