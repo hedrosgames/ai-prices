@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T16:50:52.357Z",
+  "generatedAt": "2026-12-20T17:06:02.189Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-19",
-  "collectedAtBrt": "19/12/2026 13:50 BRT",
-  "previousCollectedDateBrt": "2026-12-18",
+  "collectedDateBrt": "2026-12-20",
+  "collectedAtBrt": "20/12/2026 14:06 BRT",
+  "previousCollectedDateBrt": "2026-12-19",
   "releases": [
     {
       "id": "openai",
@@ -17,7 +17,7 @@
       "dateLabel": "18/12/2026",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "fingerprint": "https://openai.com/index/human-oversight-of-ai-research",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -87,7 +87,7 @@
       "dateLabel": "18/12/2026",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
       "fingerprint": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -180,12 +180,12 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "v2.6.4",
-      "date": "2026-12-18T11:30:33.000Z",
-      "dateLabel": "18/12/2026",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
-      "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
-      "isNew": false,
+      "topic": "v2.6.7",
+      "date": "2026-12-20T15:57:13.000Z",
+      "dateLabel": "20/12/2026",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+      "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+      "isNew": true,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "rust-v0.180.0-alpha.10",
-      "date": "2026-12-19T06:57:06.000Z",
-      "dateLabel": "19/12/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
+      "topic": "rust-v0.180.0-alpha.11",
+      "date": "2026-12-20T16:39:37.000Z",
+      "dateLabel": "20/12/2026",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11",
       "isNew": true,
       "carried": false
     },
