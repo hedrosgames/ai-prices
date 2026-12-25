@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T18:34:37.922Z",
+  "generatedAt": "2026-12-25T18:35:38.330Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-24",
-  "collectedAtBrt": "24/12/2026 15:34 BRT",
-  "previousCollectedDateBrt": "2026-12-23",
+  "collectedDateBrt": "2026-12-25",
+  "collectedAtBrt": "25/12/2026 15:35 BRT",
+  "previousCollectedDateBrt": "2026-12-24",
   "releases": [
     {
       "id": "openai",
@@ -87,7 +87,7 @@
       "dateLabel": "23/12/2026",
       "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
       "fingerprint": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -171,7 +171,7 @@
       "dateLabel": "23/12/2026",
       "url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.27",
       "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.27",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "0.181.0-alpha.18",
-      "date": "2026-12-24T18:17:22.000Z",
-      "dateLabel": "24/12/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+      "topic": "0.181.0-alpha.22",
+      "date": "2026-12-25T04:38:52.000Z",
+      "dateLabel": "25/12/2026",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
       "isNew": true,
       "carried": false
     },
@@ -222,12 +222,12 @@
       "region": "cn",
       "group": null,
       "blurb": null,
-      "topic": "DeepSeek-V4.1-Flash-1214 Update",
-      "date": "2026-12-14",
-      "dateLabel": "14/12/2026",
-      "url": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update",
-      "fingerprint": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update",
-      "isNew": false,
+      "topic": "Search API now supports image",
+      "date": "2026-12-25",
+      "dateLabel": "25/12/2026",
+      "url": "https://api-docs.deepseek.com/updates#search-api-now-supports-image-search",
+      "fingerprint": "https://api-docs.deepseek.com/updates#search-api-now-supports-image-search",
+      "isNew": true,
       "carried": false
     },
     {

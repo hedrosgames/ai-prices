@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T18:34:37.922Z",
+  "generatedAt": "2026-12-25T18:35:38.330Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-24",
-  "collectedAtBrt": "24/12/2026 15:34 BRT",
-  "previousCollectedDateBrt": "2026-12-23",
+  "collectedDateBrt": "2026-12-25",
+  "collectedAtBrt": "25/12/2026 15:35 BRT",
+  "previousCollectedDateBrt": "2026-12-24",
   "radar": [
     {
       "id": "openrouter",
@@ -110,12 +110,12 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Nuvem de inferência com API para modelos e agentes.",
-      "topic": "Qwen4 35B A3B VRAM Requirements:",
-      "date": "2026-12-23T07:30:00.000Z",
-      "dateLabel": "23/12/2026",
-      "url": "https://blogs.novita.ai/qwen4-35b-a3b-vram-requirements/",
-      "fingerprint": "https://blogs.novita.ai/qwen4-35b-a3b-vram-requirements/",
-      "isNew": false,
+      "topic": "Tencent Releases Hy4.1 Flash With",
+      "date": "2026-12-25",
+      "dateLabel": "25/12/2026",
+      "url": "https://blogs.novita.ai/tencent-hy4-1-flash-release/",
+      "fingerprint": "https://blogs.novita.ai/tencent-hy4-1-flash-release/",
+      "isNew": true,
       "carried": false
     },
     {
@@ -129,7 +129,7 @@
       "dateLabel": "23/12/2026",
       "url": "https://blog.cloudflare.com/tepd-disaggregation/",
       "fingerprint": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -157,7 +157,7 @@
       "dateLabel": "23/12/2026",
       "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
       "fingerprint": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Proxy de código aberto que unifica a API de vários provedores.",
-      "topic": "1.108.35 (LTS)",
-      "date": "2026-12-23T23:23:17.000Z",
-      "dateLabel": "23/12/2026",
-      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.35",
-      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.108.35",
+      "topic": "v1.115.0",
+      "date": "2026-12-25T02:50:18.000Z",
+      "dateLabel": "24/12/2026",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0",
+      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0",
       "isNew": true,
       "carried": false
     },
@@ -236,11 +236,11 @@
       "region": null,
       "group": "harness",
       "blurb": "Agente de código da OpenAI, no app e na linha de comando.",
-      "topic": "0.181.0-alpha.18",
-      "date": "2026-12-24T18:17:22.000Z",
-      "dateLabel": "24/12/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+      "topic": "0.181.0-alpha.22",
+      "date": "2026-12-25T04:38:52.000Z",
+      "dateLabel": "25/12/2026",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
       "isNew": true,
       "carried": false
     },
@@ -269,7 +269,7 @@
       "dateLabel": "23/12/2026",
       "url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.27",
       "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.27",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -297,7 +297,7 @@
       "dateLabel": "24/12/2026",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
       "fingerprint": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     }
   ]
