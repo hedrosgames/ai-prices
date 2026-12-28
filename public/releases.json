@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T17:56:10.278Z",
+  "generatedAt": "2026-12-28T22:14:43.421Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-27",
-  "collectedAtBrt": "27/12/2026 14:56 BRT",
-  "previousCollectedDateBrt": "2026-12-26",
+  "collectedDateBrt": "2026-12-28",
+  "collectedAtBrt": "28/12/2026 19:14 BRT",
+  "previousCollectedDateBrt": "2026-12-27",
   "releases": [
     {
       "id": "openai",
@@ -45,7 +45,7 @@
       "dateLabel": "27/12/2026",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "fingerprint": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -82,12 +82,12 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "Bring third-party guardrails to your",
-      "date": "2026-12-24T01:38:04.000Z",
-      "dateLabel": "23/12/2026",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "isNew": false,
+      "topic": "How WEX built a shared,",
+      "date": "2026-12-28T18:05:17.000Z",
+      "dateLabel": "28/12/2026",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "isNew": true,
       "carried": false
     },
     {
@@ -166,12 +166,12 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "JetBrains 7.2.1-rc.28",
-      "date": "2026-12-26T17:21:02.000Z",
-      "dateLabel": "26/12/2026",
-      "url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.28",
-      "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.28",
-      "isNew": false,
+      "topic": "JetBrains 7.2.1",
+      "date": "2026-12-28T14:39:42.000Z",
+      "dateLabel": "28/12/2026",
+      "url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1",
+      "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1",
+      "isNew": true,
       "carried": false
     },
     {
@@ -194,11 +194,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "rust-v0.181.0-alpha.31",
-      "date": "2026-12-27T16:13:47.000Z",
-      "dateLabel": "27/12/2026",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
-      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
+      "topic": "0.181.0-alpha.34",
+      "date": "2026-12-28T18:03:38.000Z",
+      "dateLabel": "28/12/2026",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+      "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
       "isNew": true,
       "carried": false
     },
