@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T22:14:43.421Z",
+  "generatedAt": "2026-12-29T19:48:40.926Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-28",
-  "collectedAtBrt": "28/12/2026 19:14 BRT",
-  "previousCollectedDateBrt": "2026-12-27",
+  "collectedDateBrt": "2026-12-29",
+  "collectedAtBrt": "29/12/2026 16:48 BRT",
+  "previousCollectedDateBrt": "2026-12-28",
   "radar": [
     {
       "id": "openrouter",
@@ -110,11 +110,11 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Nuvem de inferência com API para modelos e agentes.",
-      "topic": "Ling 3.3 Flash on Novita",
-      "date": "2026-12-28T22:15:00.000Z",
-      "dateLabel": "28/12/2026",
-      "url": "https://blogs.novita.ai/ling-3-3-flash-on-novita-ai/",
-      "fingerprint": "https://blogs.novita.ai/ling-3-3-flash-on-novita-ai/",
+      "topic": "DeepSeek V4.1 Pro Release Date",
+      "date": "2026-12-29",
+      "dateLabel": "29/12/2026",
+      "url": "https://blogs.novita.ai/deepseek-v4-1-pro/",
+      "fingerprint": "https://blogs.novita.ai/deepseek-v4-1-pro/",
       "isNew": true,
       "carried": false
     },
@@ -152,11 +152,11 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Catálogo de modelos da AWS servido pela API do Amazon Bedrock.",
-      "topic": "How WEX built a shared,",
-      "date": "2026-12-28T18:05:17.000Z",
-      "dateLabel": "28/12/2026",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "topic": "Reuse Layer: What compounds when",
+      "date": "2026-12-29T16:52:04.000Z",
+      "dateLabel": "29/12/2026",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
       "isNew": true,
       "carried": false
     },
@@ -241,7 +241,7 @@
       "dateLabel": "28/12/2026",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
       "fingerprint": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -250,12 +250,12 @@
       "region": null,
       "group": "harness",
       "blurb": "Agente de código aberto que edita repositórios pelo terminal.",
-      "topic": "opencode-native 0.1.0-preview.10",
-      "date": "2026-12-26T12:11:03.000Z",
-      "dateLabel": "26/12/2026",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
-      "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
-      "isNew": false,
+      "topic": "v2.7.0",
+      "date": "2026-12-29T08:51:22.000Z",
+      "dateLabel": "29/12/2026",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "isNew": true,
       "carried": false
     },
     {
@@ -269,7 +269,7 @@
       "dateLabel": "28/12/2026",
       "url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1",
       "fingerprint": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
