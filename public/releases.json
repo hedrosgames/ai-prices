@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T19:48:40.926Z",
+  "generatedAt": "2026-12-30T19:18:20.992Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-29",
-  "collectedAtBrt": "29/12/2026 16:48 BRT",
-  "previousCollectedDateBrt": "2026-12-28",
+  "collectedDateBrt": "2026-12-30",
+  "collectedAtBrt": "30/12/2026 16:18 BRT",
+  "previousCollectedDateBrt": "2026-12-29",
   "releases": [
     {
       "id": "openai",
@@ -82,11 +82,11 @@
       "region": "us",
       "group": null,
       "blurb": null,
-      "topic": "Reuse Layer: What compounds when",
-      "date": "2026-12-29T16:52:04.000Z",
-      "dateLabel": "29/12/2026",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "topic": "Dropbox transforms product launch process",
+      "date": "2026-12-30T16:32:47.000Z",
+      "dateLabel": "30/12/2026",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
       "isNew": true,
       "carried": false
     },
@@ -185,7 +185,7 @@
       "dateLabel": "29/12/2026",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
       "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {

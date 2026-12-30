@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T19:48:40.926Z",
+  "generatedAt": "2026-12-30T19:18:20.992Z",
   "timezone": "America/Sao_Paulo",
-  "collectedDateBrt": "2026-12-29",
-  "collectedAtBrt": "29/12/2026 16:48 BRT",
-  "previousCollectedDateBrt": "2026-12-28",
+  "collectedDateBrt": "2026-12-30",
+  "collectedAtBrt": "30/12/2026 16:18 BRT",
+  "previousCollectedDateBrt": "2026-12-29",
   "radar": [
     {
       "id": "openrouter",
@@ -115,7 +115,7 @@
       "dateLabel": "29/12/2026",
       "url": "https://blogs.novita.ai/deepseek-v4-1-pro/",
       "fingerprint": "https://blogs.novita.ai/deepseek-v4-1-pro/",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
@@ -152,11 +152,11 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Catálogo de modelos da AWS servido pela API do Amazon Bedrock.",
-      "topic": "Reuse Layer: What compounds when",
-      "date": "2026-12-29T16:52:04.000Z",
-      "dateLabel": "29/12/2026",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "topic": "Dropbox transforms product launch process",
+      "date": "2026-12-30T16:32:47.000Z",
+      "dateLabel": "30/12/2026",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "fingerprint": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
       "isNew": true,
       "carried": false
     },
@@ -194,12 +194,12 @@
       "region": null,
       "group": "aggregator",
       "blurb": "Proxy de código aberto que unifica a API de vários provedores.",
-      "topic": "v1.115.0",
-      "date": "2026-12-25T02:50:18.000Z",
-      "dateLabel": "24/12/2026",
-      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0",
-      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0",
-      "isNew": false,
+      "topic": "v1.116.0",
+      "date": "2026-12-30T18:36:30.000Z",
+      "dateLabel": "30/12/2026",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
+      "fingerprint": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
+      "isNew": true,
       "carried": false
     },
     {
@@ -255,7 +255,7 @@
       "dateLabel": "29/12/2026",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
       "fingerprint": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
-      "isNew": true,
+      "isNew": false,
       "carried": false
     },
     {
